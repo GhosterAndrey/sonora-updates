@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260">
+<title>SONORA — плеер для Windows</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".3"><stop stop-color="#13121c"/><stop offset=".56" stop-color="#272038"/><stop offset="1" stop-color="#3a3059"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#f8d3ad"/><stop offset=".5" stop-color="#bf9aff"/><stop offset="1" stop-color="#87dcff"/></linearGradient>
+<clipPath id="edge"><rect width="1120" height="260" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1120" height="260" fill="url(#night)"/>
+<g fill="none" stroke="url(#light)" stroke-opacity=".53" stroke-width="1.6">
+<path d="M480 300 C720 315 735 -200 915 60 S1140 200 1190 36"/>
+<path d="M480 297 C720 303 735 -177 915 66 S1140 183 1190 36"/>
+<path d="M480 294 C720 291 735 -154 915 72 S1140 166 1190 36"/>
+<path d="M480 291 C720 279 735 -131 915 78 S1140 149 1190 36"/>
+<path d="M480 288 C720 267 735 -108 915 84 S1140 132 1190 36"/>
+<path d="M480 285 C720 255 735 -85 915 90 S1140 115 1190 36"/>
+<path d="M480 282 C720 243 735 -62 915 96 S1140 98 1190 36"/>
+<path d="M480 279 C720 231 735 -39 915 102 S1140 81 1190 36"/>
+<path d="M480 276 C720 219 735 -16 915 108 S1140 64 1190 36"/>
+<path d="M480 273 C720 207 735 7 915 114 S1140 47 1190 36"/>
+<path d="M480 270 C720 195 735 30 915 120 S1140 30 1190 36"/>
+<path d="M480 267 C720 183 735 53 915 126 S1140 13 1190 36"/>
+<path d="M480 264 C720 171 735 76 915 132 S1140 -4 1190 36"/>
+<path d="M480 261 C720 159 735 99 915 138 S1140 -21 1190 36"/>
+<path d="M480 258 C720 147 735 122 915 144 S1140 -38 1190 36"/>
+<path d="M480 255 C720 135 735 145 915 150 S1140 -55 1190 36"/>
+<path d="M480 252 C720 123 735 168 915 156 S1140 -72 1190 36"/>
+<path d="M480 249 C720 111 735 191 915 162 S1140 -89 1190 36"/>
+<path d="M480 246 C720 99 735 214 915 168 S1140 -106 1190 36"/>
+<path d="M480 243 C720 87 735 237 915 174 S1140 -123 1190 36"/>
+<path d="M480 240 C720 75 735 260 915 180 S1140 -140 1190 36"/>
+<path d="M480 237 C720 63 735 283 915 186 S1140 -157 1190 36"/>
+<path d="M480 234 C720 51 735 306 915 192 S1140 -174 1190 36"/>
+<path d="M480 231 C720 39 735 329 915 198 S1140 -191 1190 36"/>
+<path d="M480 228 C720 27 735 352 915 204 S1140 -208 1190 36"/>
+<path d="M480 225 C720 15 735 375 915 210 S1140 -225 1190 36"/>
+<path d="M480 222 C720 3 735 398 915 216 S1140 -242 1190 36"/>
+</g>
+<path transform="translate(27 14) scale(.9)" d="M66 104v48 M98 78v100 M130 56v144 M162 83v90 M194 107v42" stroke="url(#light)" stroke-width="17" stroke-linecap="round"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="255" y="137" font-weight="700" letter-spacing="10" font-size="68" fill="#faf8ff">SONORA</text>
+<text x="259" y="181" font-size="21" letter-spacing="3" fill="#d5c9ed">WINDOWS   /   x64</text></g>
+</g>
+</svg>
