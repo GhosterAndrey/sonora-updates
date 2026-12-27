@@ -6,7 +6,7 @@
 
 Включи трек, и SONORA подберёт цвета плеера под его обложку.<br>Открой текст песни, собери очередь или запусти «Мою волну».
 
-### [↓ Скачать SONORA 1.1.3 для Windows x64 · 156 МБ](https://github.com/GhosterAndrey/sonora-updates/releases/download/v1.1.3/SONORA-windows-x64-1.1.3.exe)
+### [↓ Скачать SONORA 1.1.5 для Windows x64 · 156 МБ](https://github.com/GhosterAndrey/sonora-updates/releases/download/v1.1.5/SONORA-windows-x64-1.1.5.exe)
 
 [Последняя версия](https://github.com/GhosterAndrey/sonora-updates/releases/latest)　·　[Вход в Spotify](#spotify)　·　[Смена Client ID](#смена-client-id)　·　[Яндекс Музыка](#яндекс-музыка)　·　[Помощь](#помощь)
 
