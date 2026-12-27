@@ -6,7 +6,7 @@
 
 Включи трек, и SONORA подберёт цвета плеера под его обложку.<br>Открой текст песни, собери очередь или запусти «Мою волну».
 
-### [↓ Скачать SONORA 1.1.2 для Windows x64 · 156 МБ](https://github.com/GhosterAndrey/sonora-updates/releases/download/v1.1.2/SONORA-windows-x64-1.1.2.exe)
+### [↓ Скачать SONORA 1.1.3 для Windows x64 · 156 МБ](https://github.com/GhosterAndrey/sonora-updates/releases/download/v1.1.3/SONORA-windows-x64-1.1.3.exe)
 
 [Последняя версия](https://github.com/GhosterAndrey/sonora-updates/releases/latest)　·　[Вход в Spotify](#spotify)　·　[Смена Client ID](#смена-client-id)　·　[Яндекс Музыка](#яндекс-музыка)　·　[Помощь](#помощь)
 
@@ -73,6 +73,6 @@ Client ID — идентификатор приложения в Spotify. Его
 | Spotify пишет Invalid redirect URI | Сверь [адрес возврата](https://developer.spotify.com/documentation/web-api/concepts/redirect_uri) с шагом 1. Важно указать именно 127.0.0.1, порт 43827 и путь /callback. Сохрани настройки проекта. |
 | Браузер не возвращает в SONORA | Если прошло больше трёх минут, начни вход заново из плеера. Старая вкладка уже не подойдёт. |
 | Вход прошёл, но трек не играет | Проверь Premium на выбранном аккаунте Spotify и обнови разрешения. Для Яндекс Музыки проверь подписку в Яндекс ID. |
-| Windows показывает неизвестного издателя | Установщик 1.1.2 не подписан сертификатом Windows. Сверь SHA-256 файла с данными в [релизе](https://github.com/GhosterAndrey/sonora-updates/releases/tag/v1.1.2). Если значения различаются, не запускай файл. |
+| Windows показывает неизвестного издателя | Установщик 1.1.3 не подписан сертификатом Windows. Сверь SHA-256 файла с данными в [релизе](https://github.com/GhosterAndrey/sonora-updates/releases/tag/v1.1.3). Если значения различаются, не запускай файл. |
 
 [Сообщить об ошибке](https://github.com/GhosterAndrey/sonora-updates/issues/new) · Укажи версию SONORA, сервис и шаги, после которых возникла ошибка. Скрой личные данные на скриншотах.
